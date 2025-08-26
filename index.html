@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deshi-Deals | Home</title>
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+
+  <!-- tailwind & daisyUI cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Work sans google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body class="work-sans">
+  <header class="shadow py-3">
+    <div class="flex justify-center items-center gap-1">
+      <img class="w-12" src="./assets/logo.png" alt="">
+      <div class="">
+        <h2 class="text-pink-500 text-xl">Deshi <span class="font-bold">Deals</span></h2>
+        <p class="text-sm text-gray-500">Cheap Price , Best Quality</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- banner section -->
+  <section class="bg-linear-to-b  from-[#ffffff] to-[#f6ddea]">
+    <div class="text-center mt-24">
+      <h1 class="text-5xl font-semibold">Purchase TK 200 or above & get <br> <span class="text-pink-500">20% off</span>
+      </h1>
+      <div class="flex justify-center items-center gap-7 mt-10">
+        <p class="font-semibold text-1xl">Use Promo Code</p>
+        <button class="bg-pink-500 text-white py-2 px-8 rounded-sm font-semibold text-1xl">SELL200</button>
+      </div>
+      <div class="flex justify-center">
+        <img class="-mb-30" src="./assets/hero-bg.png" alt="">
+      </div>
+    </div>
+  </section>
+
+
+  <main class="bg-gray-100">
+    <section id="products-container" class="w-11/12 mx-auto pt-20 grid grid-cols-12 gap-8">
+
+      <section id="product-box" class=" col-span-9 mt-32">
+
+
+        <!-- Kitchenware -->
+        <div class="">
+          <h1 class="text-2xl font-bold mb-5">Kitchenware</h1>
+          <div class="kitche-items grid grid-cols-3 gap-5">
+            <!-- product card 1 -->
+            <div class="card bg-base-100  shadow-sm">
+              <figure class=" bg-gray-200 m-4 rounded-xl">
+                <img src="./assets/kitchen-1.png" alt="Shoes" class="rounded-xl py-5" />
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title">K. Accessories All</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p class="text-gray-500 font-bold"> <span>150</span> Tk</p>
+              </div>
+              <div class="m-5">
+                <button class="btn bg-pink-500 text-white btn-block card-btn">Add to Cart</button>
+              </div>
+            </div>
+
+            <!-- product card 2 -->
+            <div class="card bg-base-100  shadow-sm">
+              <figure class=" bg-gray-200 m-4 rounded-xl">
+                <img src="./assets/kitchen-2.png" alt="Shoes" class="rounded-xl py-5" />
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title">K. Accessories</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p class="text-gray-500 font-bold"> <span>250</span> Tk</p>
+              </div>
+              <div class="m-5">
+                <button class="btn bg-pink-500 text-white btn-block card-btn">Add to Cart</button>
+              </div>
+            </div>
+
+            <!-- product card 3 -->
+            <div class="card bg-base-100  shadow-sm">
+              <figure class=" bg-gray-200 m-4 rounded-xl">
+                <img src="./assets/kitchen-3.png" alt="Shoes" class="rounded-xl py-5" />
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 id="card-title-1" class="card-title">Home Cooker</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p class="text-gray-500 font-bold"> <span id="card-price-1">400</span> Tk</p>
+              </div>
+              <div class="m-5">
+                <button class="btn bg-pink-500 text-white btn-block card-btn">Add to Cart</button>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+
+        <!-- Sportswear -->
+        <div>
+          <h1 class="text-2xl font-bold mb-5 mt-6">Sportswear</h1>
+          <div class="kitche-items grid grid-cols-3 gap-5">
+            <!-- product card 1 -->
+            <div class="card bg-base-100  shadow-sm">
+              <figure class=" bg-gray-200 m-4 rounded-xl">
+                <img src="./assets/sports-1.png" alt="Shoes" class="rounded-xl py-5" />
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title">Sports Back Cap</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p class="text-gray-500 font-bold"> <span>250</span> Tk</p>
+              </div>
+              <div class="m-5">
+                <button class="btn bg-pink-500 text-white btn-block card-btn">Add to Cart</button>
+              </div>
+            </div>
+
+            <!-- product card 2 -->
+            <div class="card bg-base-100  shadow-sm">
+              <figure class=" bg-gray-200 m-4 rounded-xl">
+                <img src="./assets/sports-2.png" alt="Shoes" class="rounded-xl py-5" />
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title">Full Jersey Set</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p class="text-gray-500 font-bold"> <span>2000</span> Tk</p>
+              </div>
+              <div class="m-5">
+                <button class="btn bg-pink-500 text-white btn-block card-btn">Add to Cart</button>
+              </div>
+            </div>
+
+            <!-- product card 3 -->
+            <div class="card bg-base-100  shadow-sm">
+              <figure class=" bg-gray-200 m-4 rounded-xl">
+                <img src="./assets/sports-3.png" alt="Shoes" class="rounded-xl py-5" />
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 id="card-title-1" class="card-title">Sports cates</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p class="text-gray-500 font-bold"> <span id="card-price-1">1200</span> Tk</p>
+              </div>
+              <div class="m-5">
+                <button class="btn bg-pink-500 text-white btn-block card-btn">Add to Cart</button>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+
+        <!-- Furniture -->
+        <div>
+          <h1 class="text-2xl font-bold mb-5 mt-6">Furniture</h1>
+          <div class="kitche-items grid grid-cols-3 gap-5">
+            <!-- product card 1 -->
+            <div class="card bg-base-100  shadow-sm">
+              <figure class=" bg-gray-200 m-4 rounded-xl">
+                <img src="./assets/furniture-1.png" alt="Shoes" class="rounded-xl py-5" />
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title">Single Relax Chair</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p class="text-gray-500 font-bold"> <span>950<span> Tk</p>
+              </div>
+              <div class="m-5">
+                <button class="btn bg-pink-500 text-white btn-block card-btn">Add to Cart</button>
+              </div>
+            </div>
+
+            <!-- product card 2 -->
+            <div class="card bg-base-100  shadow-sm">
+              <figure class=" bg-gray-200 m-4 rounded-xl">
+                <img src="./assets/furniture-2.png" alt="Shoes" class="rounded-xl py-5" />
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 class="card-title">Children play</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p class="text-gray-500 font-bold"> <span>800</span> Tk</p>
+              </div>
+              <div class="m-5">
+                <button class="btn bg-pink-500 text-white btn-block card-btn">Add to Cart</button>
+              </div>
+            </div>
+
+            <!-- product card 3 -->
+            <div class="card bg-base-100  shadow-sm">
+              <figure class=" bg-gray-200 m-4 rounded-xl">
+                <img src="./assets/furniture-3.png" alt="Shoes" class="rounded-xl py-5" />
+              </figure>
+              <div class="card-body items-center text-center">
+                <h2 id="card-title-1" class="card-title">Flexible Sofa</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p class="text-gray-500 font-bold"> <span id="card-price-1">1600</span> Tk</p>
+              </div>
+              <div class="m-5">
+                <button class="btn bg-pink-500 text-white btn-block card-btn">Add to Cart</button>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+
+
+
+      </section>
+
+      <aside id="card-box" class=" col-span-3 mt-32">
+        <div class="bg-white p-5 rounded-lg mt-13">
+          <h2 class="font-bold">Have coupon?</h2>
+          <div class="join">
+            <input class="input join-item " placeholder="Email" />
+            <button class="btn join-item rounded-r-lg bg-pink-500 text-white">Apply</button>
+          </div>
+        </div>
+
+        <div class="cart-box bg-white mt-10 p-5 rounded-lg">
+          <div class="flex justify-between items-center">
+            <h2 class="font-semibold text-xl">Cart</h2>
+            <button class="btn mb-3 text-lg " id="btn-clear">Clear</button>
+          </div>
+          <div class="space-y-5" id="cart-container">
+
+          </div>
+          <div class="mt-5">
+            <h2 class="my-1 font-semibold">Total price: <span id="total-price">0</span> Tk</h2>
+            <h2 class="my-1 font-semibold">Total Quantity: <span id="total-quantity">0</span> Items</h2>
+            <button class="btn join-item  bg-pink-500 text-white btn-block text-lg">Make Purchase</button>
+          </div>
+        </div>
+      </aside>
+
+    </section>
+  </main>
+
+
+
+  <script src="./script/index.js"></script>
+</body>
+
+</html>
