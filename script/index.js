@@ -92,6 +92,11 @@ document.getElementById('btn-clear').addEventListener('click',function(){
 
 })
 
+document.getElementById('make-button').addEventListener('click', function(){
+    const cartContainer = getElement('cart-container');
+     cartContainer.innerHTML = "";
+     alert(" Your Order Booked ✅✅✅")
+})
 
 
 
